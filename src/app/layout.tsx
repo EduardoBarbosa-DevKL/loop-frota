@@ -12,10 +12,12 @@ export default function RootLayout({
     <html lang="pt-BR">
       <body className="min-h-screen bg-gray-50 text-gray-900 antialiased">
         <nav className="border-b border-gray-200 bg-white">
-          <div className="mx-auto flex max-w-4xl gap-6 p-4 text-sm font-medium">
+          <div className="mx-auto flex max-w-4xl flex-wrap gap-6 p-4 text-sm font-medium">
             <span className="font-bold">Gestão de Frotas</span>
+            <Link href="/" className="text-blue-600">Dashboard</Link>
             <Link href="/veiculos" className="text-blue-600">Veículos</Link>
             <Link href="/utilizacoes" className="text-blue-600">Utilizações</Link>
+            <Link href="/historico" className="text-blue-600">Histórico</Link>
           </div>
         </nav>
         {children}
