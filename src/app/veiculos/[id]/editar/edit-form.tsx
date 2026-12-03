@@ -1,11 +1,13 @@
 "use client";
 import { useActionState } from "react";
+import { FUEL_TYPES } from "@/lib/fuel";
 import { updateVehicle, type FormState } from "../../actions";
 type Vehicle = {
   id: string;
   plate: string;
   brand: string;
   model: string;
+  fuel_type: string;
   current_km: number;
   status: string;
 };
@@ -40,6 +42,18 @@ export default function EditForm({ vehicle }: { vehicle: Vehicle }) {
       </div>
       <input name="brand" defaultValue={vehicle.brand} required className={input} />
       <input name="model" defaultValue={vehicle.model} required className={input} />
+      <select
+        name="fuel_type"
+        required
+        defaultValue={vehicle.fuel_type}
+        className={`${input} bg-white sm:col-span-2`}
+      >
+        {FUEL_TYPES.map((f) => (
+          <option key={f.value} value={f.value}>
+            {f.label}
+          </option>
+        ))}
+      </select>
       <div className="sm:col-span-2 flex items-center gap-3">
         <button
           disabled={pending}

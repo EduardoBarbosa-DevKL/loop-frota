@@ -1,5 +1,6 @@
-﻿"use client";
+"use client";
 import { useActionState, useEffect, useRef } from "react";
+import { FUEL_TYPES } from "@/lib/fuel";
 import { createVehicle, type FormState } from "./actions";
 const input = "w-full rounded border border-gray-300 px-3 py-2 text-sm";
 export default function VehicleForm() {
@@ -21,6 +22,21 @@ export default function VehicleForm() {
       <input name="current_km" type="number" min={0} placeholder="Km atual" required className={input} />
       <input name="brand" placeholder="Marca" required className={input} />
       <input name="model" placeholder="Modelo" required className={input} />
+      <select
+        name="fuel_type"
+        required
+        defaultValue=""
+        className={`${input} bg-white sm:col-span-2`}
+      >
+        <option value="" disabled>
+          Tipo de combustível
+        </option>
+        {FUEL_TYPES.map((f) => (
+          <option key={f.value} value={f.value}>
+            {f.label}
+          </option>
+        ))}
+      </select>
       <div className="sm:col-span-2 flex items-center gap-3">
         <button
           disabled={pending}

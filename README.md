@@ -8,7 +8,7 @@ Sistema web simplificado para gerenciar a frota de veículos de uma empresa: cad
 ## Funcionalidades
 
 - **Dashboard:** total de veículos, disponíveis, em utilização, quilometragem total percorrida (soma das utilizações devolvidas), ocupação da frota, veículos em utilização agora e últimas utilizações.
-- **Cadastro de veículos:** cadastrar, editar e consultar (placa, marca, modelo, quilometragem atual e status).
+- **Cadastro de veículos:** cadastrar, editar e consultar (placa, marca, modelo, tipo de combustível, quilometragem atual e status), com filtro por tipo de combustível.
 - **Controle de utilização:** selecionar o veículo, informar colaborador, data e km de saída; registrar a devolução com a km final. A km percorrida é calculada automaticamente, e o status e a km do veículo são atualizados.
 - **Histórico:** todas as utilizações, com veículo, colaborador, saída, devolução, km percorrida e situação (Em utilização ou Devolvida).
 

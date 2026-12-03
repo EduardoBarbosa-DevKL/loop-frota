@@ -6,6 +6,7 @@ create table vehicles (
   plate text not null unique,
   brand text not null,
   model text not null,
+  fuel_type text not null default 'flex' check (fuel_type in ('gasolina', 'etanol', 'flex', 'diesel', 'gnv', 'eletrico', 'hibrido')),
   current_km integer not null check (current_km >= 0),
   status text not null default 'available' check (status in ('available', 'in_use')),
   created_at timestamptz not null default now()
