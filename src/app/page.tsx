@@ -71,7 +71,7 @@ export default async function DashboardPage() {
   return (
     <main className="mx-auto max-w-4xl space-y-8 p-6">
       <div>
-        <h1 className="text-2xl font-bold">Visão geral da frota</h1>
+        <h1 className="text-2xl font-bold">Dashboard</h1>
         <p className="text-sm text-gray-500">
           Situação atual dos veículos e das utilizações registradas.
         </p>
@@ -99,7 +99,7 @@ export default async function DashboardPage() {
           label="Quilometragem total percorrida"
           value={formatKm(totalKm)}
           hint={`soma de ${done.length} ${
-            done.length === 1 ? "utilização concluída" : "utilizações concluídas"
+            done.length === 1 ? "utilização devolvida" : "utilizações devolvidas"
           }`}
           accent="border-l-gray-800"
         />
@@ -193,11 +193,11 @@ export default async function DashboardPage() {
                   <td className="p-3">
                     {u.return_km === null ? (
                       <span className="rounded bg-amber-100 px-2 py-1 text-xs font-medium text-amber-800">
-                        Em andamento
+                        Em utilização
                       </span>
                     ) : (
                       <span className="rounded bg-green-100 px-2 py-1 text-xs font-medium text-green-800">
-                        Concluída
+                        Devolvida
                       </span>
                     )}
                   </td>

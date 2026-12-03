@@ -23,7 +23,7 @@ export default async function HistoricoPage() {
   const usages = (data ?? []) as unknown as Usage[];
   return (
     <main className="mx-auto max-w-5xl space-y-6 p-6">
-      <h1 className="text-2xl font-bold">Histórico de utilização</h1>
+      <h1 className="text-2xl font-bold">Histórico</h1>
       {error && <p className="text-red-600">Erro ao carregar o histórico.</p>}
       <div className="overflow-x-auto rounded-lg border border-gray-200 bg-white">
         <table className="w-full text-left text-sm">
@@ -68,7 +68,7 @@ export default async function HistoricoPage() {
                   {u.distance_km !== null ? formatKm(u.distance_km) : "-"}
                 </td>
                 <td className="p-3">
-                  {u.return_km === null ? "Em andamento" : "Concluída"}
+                  {u.return_km === null ? "Em utilização" : "Devolvida"}
                 </td>
               </tr>
             ))}

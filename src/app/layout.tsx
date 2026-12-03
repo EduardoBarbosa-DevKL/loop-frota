@@ -15,8 +15,8 @@ export default function RootLayout({
           <div className="mx-auto flex max-w-4xl flex-wrap gap-6 p-4 text-sm font-medium">
             <span className="font-bold">Gestão de Frotas</span>
             <Link href="/" className="text-blue-600">Dashboard</Link>
-            <Link href="/veiculos" className="text-blue-600">Veículos</Link>
-            <Link href="/utilizacoes" className="text-blue-600">Utilizações</Link>
+            <Link href="/veiculos" className="text-blue-600">Cadastro de veículos</Link>
+            <Link href="/utilizacoes" className="text-blue-600">Controle de utilização</Link>
             <Link href="/historico" className="text-blue-600">Histórico</Link>
           </div>
         </nav>

@@ -29,7 +29,7 @@ export default async function UtilizacoesPage() {
   });
   return (
     <main className="mx-auto max-w-4xl space-y-8 p-6">
-      <h1 className="text-2xl font-bold">Utilizações</h1>
+      <h1 className="text-2xl font-bold">Controle de utilização</h1>
       <section className="space-y-3">
         <h2 className="text-lg font-semibold">Registrar saída</h2>
         {error && <p className="text-red-600">Erro ao carregar veículos.</p>}

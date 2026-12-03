@@ -9,7 +9,7 @@ export default async function VeiculosPage() {
     .order("created_at", { ascending: false });
   return (
     <main className="mx-auto max-w-4xl space-y-6 p-6">
-      <h1 className="text-2xl font-bold">Veículos</h1>
+      <h1 className="text-2xl font-bold">Cadastro de veículos</h1>
       <VehicleForm />
       {error && <p className="text-red-600">Erro ao carregar veículos.</p>}
       <div className="overflow-x-auto rounded-lg border border-gray-200 bg-white">
