@@ -1,4 +1,5 @@
-﻿import { supabase } from "@/lib/supabase";
+import Link from "next/link";
+import { supabase } from "@/lib/supabase";
 import VehicleForm from "./vehicle-form";
 export const dynamic = "force-dynamic";
 export default async function VeiculosPage() {
@@ -19,6 +20,7 @@ export default async function VeiculosPage() {
               <th className="p-3">Veículo</th>
               <th className="p-3">Km atual</th>
               <th className="p-3">Status</th>
+              <th className="p-3"></th>
             </tr>
           </thead>
           <tbody>
@@ -30,11 +32,16 @@ export default async function VeiculosPage() {
                 <td className="p-3">
                   {v.status === "available" ? "Disponível" : "Em utilização"}
                 </td>
+                <td className="p-3 text-right">
+                  <Link href={`/veiculos/${v.id}/editar`} className="text-blue-600">
+                    Editar
+                  </Link>
+                </td>
               </tr>
             ))}
             {vehicles?.length === 0 && (
               <tr>
-                <td colSpan={4} className="p-6 text-center text-gray-500">
+                <td colSpan={5} className="p-6 text-center text-gray-500">
                   Nenhum veículo cadastrado.
                 </td>
               </tr>
